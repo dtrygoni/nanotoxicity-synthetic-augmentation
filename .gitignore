@@ -1,0 +1,25 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Windows and Office temporary files
+Thumbs.db
+desktop.ini
+~$*
+
+# Trained model objects: regenerable, and can reach hundreds of MB
+Results/**/*.rds
+Results/**/*.pkl
+
+# Generation logs, checkpoints and fold indices
+Results/**/*.log
+Results/**/*.npz
